@@ -1,0 +1,22 @@
+body {
+    text-align: center;
+}
+
+img {
+    text-align: left;
+}
+
+html { font-family: 'Gill Sans', sans-serif;
+    font-size: 24 px;
+    line-height: 32 px;
+    background-color: rgb(238, 159, 196);
+    margin-left: auto;
+    margin-right: auto;
+    max-width:40%;
+    }
+
+a:hover {
+    transition-duration: 1s;
+    color: purple
+}
+
